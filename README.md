@@ -12,30 +12,31 @@ Hack feita por **VrepliroidV (Gabriel Calmon)**.
 
 ## Download
 
-- [Donkey Kong Country 2 Extended.bps](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/Donkey%20Kong%20Country%202%20Extended.bps) (recomendado)
-- [Donkey Kong Country 2 Extended.ips](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/Donkey%20Kong%20Country%202%20Extended.ips)
-- [LEIAME - Donkey Kong Country 2 Extended.txt](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/LEIAME%20-%20Donkey%20Kong%20Country%202%20Extended.txt)
+Escolha o patch conforme a sua ROM:
 
-Os dois patches dão a mesma ROM; use só um deles.
+| Sua ROM | CRC32 da ROM | Patch |
+|---|---|---|
+| Donkey Kong Country 2 (USA) v1.0, sem "Rev 1" no nome | `006364DB` | [Donkey Kong Country 2 Extended.bps](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/Donkey%20Kong%20Country%202%20Extended.bps) (recomendado) ou [.ips](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/Donkey%20Kong%20Country%202%20Extended.ips) |
+| Donkey Kong Country 2 (USA) **Rev 1** (v1.1) | `4E2D90F4` | [Donkey Kong Country 2 Extended - Rev 1.bps](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/Donkey%20Kong%20Country%202%20Extended%20-%20Rev%201.bps) |
+
+Use só um deles. Todos dão a mesma ROM no final.
+
+- [LEIAME - Donkey Kong Country 2 Extended.txt](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/LEIAME%20-%20Donkey%20Kong%20Country%202%20Extended.txt)
 
 ## Como aplicar
 
-> **Atenção:** este patch **não funciona na ROM Rev 1 (v1.1)**; com ela, o jogo fica na tela preta.
-> Use a primeira versão, a v1.0, sem "Rev 1" no nome e com CRC32 `006364DB`. Prefira o `.bps`, que
-> confere a ROM antes de aplicar; o `.ips` não confere.
+> **Atenção:** com o patch da outra versão, o jogo fica na tela preta. Se o programa avisar que a ROM
+> não é a certa, troque de patch em vez de ignorar o aviso. O `.ips` não permite essa conferência.
 
 | | |
 |---|---|
-| ROM necessária | Donkey Kong Country 2 (USA) v1.0, original, sem header, 4 MB |
-| CRC32 da ROM original | `006364DB` |
-| CRC32 depois do patch | `D89E3895` (a ROM fica com 6 MB) |
+| ROM necessária | Donkey Kong Country 2 (USA), v1.0 ou Rev 1, original, sem header, 4 MB |
+| CRC32 depois do patch | `D89E3895` nas duas (a ROM fica com 6 MB) |
 
-1. Baixe o patch `Donkey Kong Country 2 Extended.bps` (recomendado) ou o
-   `Donkey Kong Country 2 Extended.ips`.
+1. Baixe o patch da sua ROM, na tabela acima.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
    ROM Patcher JS (no navegador).
-3. Use sempre a ROM original sem modificações, nunca uma que já recebeu uma versão anterior do
-   patch.
+3. Use sempre a ROM original sem modificações, nunca uma que já recebeu um patch.
 
 A ROM não está incluída neste repositório.
 
@@ -141,13 +142,18 @@ boss fight and the **story prologue** from the Game Boy Advance version to the S
 
 Stronghold Showdown is now called Kerozene Showdown.
 
-> **Important:** this patch **does not work with the Rev 1 (v1.1) ROM**, which only gives a black
-> screen. Use the first release, v1.0, without "Rev 1" in its name and with CRC32 `006364DB`. The BPS
-> is the safer choice because it checks the ROM before patching; the IPS does not.
+Use the patch that matches your ROM (unmodified, headerless, 4 MB):
 
-Apply the BPS (recommended) or the IPS to an unmodified, headerless Donkey Kong Country 2 (USA) v1.0
-ROM (4 MB, CRC32 `006364DB`). The patched ROM is 6 MB, CRC32 `D89E3895`. Tested on Snes9x, not yet on
-real hardware. The ROM is not included.
+| Your ROM | ROM CRC32 | Patch |
+|---|---|---|
+| Donkey Kong Country 2 (USA) v1.0, without "Rev 1" in its name | `006364DB` | [Donkey Kong Country 2 Extended.bps](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/Donkey%20Kong%20Country%202%20Extended.bps) (recommended) or [.ips](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/Donkey%20Kong%20Country%202%20Extended.ips) |
+| Donkey Kong Country 2 (USA) **Rev 1** (v1.1) | `4E2D90F4` | [Donkey Kong Country 2 Extended - Rev 1.bps](https://github.com/VrepliroidV/Donkey-Kong-Country-2-Extended/raw/main/Donkey%20Kong%20Country%202%20Extended%20-%20Rev%201.bps) |
+
+> **Important:** the wrong patch only gives a black screen. If your patcher warns that the ROM does not
+> match, switch patches instead of ignoring the warning. The IPS does not allow this check.
+
+Both versions give the same patched ROM: 6 MB, CRC32 `D89E3895`. Tested on Snes9x, not yet on real
+hardware. The ROM is not included.
 
 ## Terms of use (English)
 
