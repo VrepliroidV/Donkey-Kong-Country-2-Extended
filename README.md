@@ -1,13 +1,14 @@
 # Donkey Kong Country 2 Extended
 
 Patch para **Donkey Kong Country 2: Diddy's Kong Quest** (Super Nintendo) que traz para o SNES o
-chefe **Kerozene** e o **prólogo da história**, que só existiam na versão de Game Boy Advance, e
-acrescenta uma cutscene nova com a nave do K. Rool.
+chefe **Kerozene** e o **prólogo da história**, que só existiam na versão de Game Boy Advance. A
+hack também tem **tradução para português do Brasil**, uma **tela de título nova**, inspirada na
+versão beta do jogo, e uma cutscene nova com a fuga do K. Rool.
 
 Hack feita por **Repliroid do Futuro (Gabriel Calmon)**.
 
-![Kerozene com as Kleevers](images/kerozene_kleevers.png) ![Kerozene cuspindo fogo](images/kerozene_fogo.png)
-![Kerozene Showdown no mapa](images/kerozene_showdown.png) ![Cutscene da nave](images/cutscene_nave.png)
+![Tela de título nova](images/titulo_aberto.png) ![Kerozene com as Kleevers](images/kerozene_kleevers.png)
+![Fuga do K. Rool](images/krool_fuga.png) ![Cutscene da nave](images/cutscene_nave.png)
 
 ## Download
 
@@ -23,7 +24,7 @@ Os dois patches dão a mesma ROM; use só um deles.
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA) v1.0, original, sem header, 4 MB |
 | CRC32 da ROM original | `006364DB` |
-| CRC32 depois do patch | `6AAA7DFC` (a ROM fica com 6 MB) |
+| CRC32 depois do patch | `DA885E7E` (a ROM fica com 6 MB) |
 
 1. Baixe o patch `Donkey Kong Country 2 Extended.bps` (recomendado) ou o
    `Donkey Kong Country 2 Extended.ips`.
@@ -39,12 +40,34 @@ A hack foi testada no emulador Snes9x. Ainda não foi testada em console real. C
 
 ## O que tem
 
+### Tela de título nova
+
+- O baú começa fechado, em uma cena escura, e depois abre, como na versão beta do jogo. As moedas
+  de dentro são as da versão final.
+- O letreiro antigo deu lugar à logo completa do Donkey Kong Country 2.
+
+![Baú fechado](images/titulo_fechado.png) ![Baú aberto](images/titulo_aberto.png)
+
+### Português do Brasil
+
+- O francês foi substituído por **português do Brasil**: menus, nomes dos mundos e das fases,
+  falas dos personagens, prólogo e créditos.
+- O jogo começa em inglês. Para trocar, use a opção de idioma no canto de baixo, à direita, da tela
+  de seleção de jogo.
+- Alguns textos desenhados nos gráficos continuam em inglês, como o Game Over e as placas.
+- O som já começa em **estéreo** (no original, começa em mono).
+
+![Menu em português](images/menu_portugues.png)
+
 ### Luta contra o Kerozene
 
 - O **Kerozene**, chefe da versão de Game Boy Advance, agora é enfrentado no SNES, com cores
-  ajustadas para combinar com o castelo.
+  ajustadas para combinar com o castelo e a neblina do mapa no céu.
 - Ele ataca com as Kleevers e com fogo, e dá para subir nos punhos dele.
-- A fase Stronghold Showdown passa a se chamar **Kerozene Showdown**.
+- A fase Stronghold Showdown passa a se chamar **Kerozene Showdown** ("Duelo com Kerozene" em
+  português).
+
+![Kerozene cuspindo fogo](images/kerozene_fogo.png) ![A fase no mapa](images/kerozene_showdown.png)
 
 ### Prólogo da história
 
@@ -57,15 +80,16 @@ um jogo novo: o B avança o texto e o START pula a história.
 - A cabine da nave usa o cenário e os personagens do próprio Donkey Kong Country 2 de SNES.
 - As músicas também são as do SNES: a do Funky's Flights na praia e a da nave do K. Rool da cabine
   até o fim.
-- Os textos estão em inglês, como no resto do jogo.
+- Os textos aparecem em inglês ou em português, conforme o idioma escolhido.
 
 ### Cutscene nova depois do Kerozene
 
+- Com o Kerozene derrotado, a câmera mostra o K. Rool, que foge usando o jato do bacamarte.
 - No mapa, a nave chega e o K. Rool sobe pela escada.
-- Na muralha, os Kongs encontram o Donkey Kong amarrado e ele é puxado para dentro da nave.
-- De volta ao mapa, é o jogador quem sobe até The Flying Krock.
+- Na muralha, os Kongs encontram o Donkey Kong amarrado, e ele é puxado para dentro da nave.
+- De volta ao mapa, os Kongs já estão na entrada de The Flying Krock.
 
-![K. Rool subindo para a nave](images/mapa_nave.png)
+![K. Rool subindo para a nave](images/mapa_nave.png) ![Kongs em The Flying Krock](images/mapa_krock.png)
 
 ### Música de morte restaurada
 
@@ -102,12 +126,19 @@ créditos para quem sugeriu.
 ## About (English)
 
 Patch for **Donkey Kong Country 2: Diddy's Kong Quest** (Super Nintendo). It brings the **Kerozene**
-boss fight and the **story prologue** from the Game Boy Advance version to the SNES, adds a new
-cutscene with K. Rool's airship after the boss, and restores K. Rool's unused death music in K. Rool
-Duel and Krocodile Kore. Stronghold Showdown is now called Kerozene Showdown.
+boss fight and the **story prologue** from the Game Boy Advance version to the SNES. It also adds:
+
+- a new title screen inspired by the beta version, with a chest that opens, and the full game logo;
+- a **Brazilian Portuguese** translation, which replaces French (the game starts in English; the
+  language option is on the file select screen);
+- a new cutscene after the boss, with K. Rool's escape and his airship;
+- K. Rool's unused death music, restored in K. Rool Duel and Krocodile Kore;
+- stereo sound by default.
+
+Stronghold Showdown is now called Kerozene Showdown.
 
 Apply the BPS (recommended) or the IPS to an unmodified, headerless Donkey Kong Country 2 (USA) v1.0
-ROM (4 MB, CRC32 `006364DB`). The patched ROM is 6 MB, CRC32 `6AAA7DFC`. Tested on Snes9x, not yet on
+ROM (4 MB, CRC32 `006364DB`). The patched ROM is 6 MB, CRC32 `DA885E7E`. Tested on Snes9x, not yet on
 real hardware. The ROM is not included.
 
 ## Terms of use (English)
