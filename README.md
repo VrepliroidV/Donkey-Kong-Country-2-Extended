@@ -24,7 +24,7 @@ Os dois patches dão a mesma ROM; use só um deles.
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA) v1.0, original, sem header, 4 MB |
 | CRC32 da ROM original | `006364DB` |
-| CRC32 depois do patch | `DA885E7E` (a ROM fica com 6 MB) |
+| CRC32 depois do patch | `342AC3D7` (a ROM fica com 6 MB) |
 
 1. Baixe o patch `Donkey Kong Country 2 Extended.bps` (recomendado) ou o
    `Donkey Kong Country 2 Extended.ips`.
@@ -138,7 +138,7 @@ boss fight and the **story prologue** from the Game Boy Advance version to the S
 Stronghold Showdown is now called Kerozene Showdown.
 
 Apply the BPS (recommended) or the IPS to an unmodified, headerless Donkey Kong Country 2 (USA) v1.0
-ROM (4 MB, CRC32 `006364DB`). The patched ROM is 6 MB, CRC32 `DA885E7E`. Tested on Snes9x, not yet on
+ROM (4 MB, CRC32 `006364DB`). The patched ROM is 6 MB, CRC32 `342AC3D7`. Tested on Snes9x, not yet on
 real hardware. The ROM is not included.
 
 ## Terms of use (English)
