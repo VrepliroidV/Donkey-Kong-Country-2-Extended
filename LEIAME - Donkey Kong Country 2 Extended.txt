@@ -6,9 +6,11 @@ Use o patch da sua ROM (original, 4 MB, sem header):
 - Donkey Kong Country 2 (USA) Rev 1 (v1.1), CRC32 4E2D90F4:
   Donkey Kong Country 2 Extended - Rev 1.bps
 ATENÇÃO: com o patch da outra versão, o jogo fica na tela preta.
+Região do emulador: deixe em automático ou NTSC. O jogo não abre em PAL nem com a opção
+"NTSC (Lie to PAL)", e a ROM original sem patch também não.
 A ROM fica com 6 MB depois do patch.
 Use sempre a ROM original sem modificações, nunca uma que já recebeu um patch.
-CRC32 da ROM depois do patch: D89E3895, nas duas versões.
+CRC32 da ROM depois do patch: E19EDFC4, nas duas versões.
 
 Testada no emulador Snes9x. Ainda não foi testada em console real. O emulador ou flashcart precisa
 aceitar ROMs de 6 MB (ExHiROM).
