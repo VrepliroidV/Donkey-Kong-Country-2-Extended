@@ -1,6 +1,8 @@
 Donkey Kong Country 2 Extended
 ==============================
 Aplicar em: Donkey Kong Country 2 (USA) v1.0 original, 4 MB, sem header, CRC32 006364DB.
+ATENÇÃO: não funciona na ROM Rev 1 (v1.1); com ela, o jogo fica na tela preta. Use a v1.0, sem
+"Rev 1" no nome. Prefira o .bps, que confere a ROM antes de aplicar; o .ips não confere.
 A ROM fica com 6 MB depois do patch.
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
 CRC32 da ROM depois do patch: D89E3895.

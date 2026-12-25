@@ -20,6 +20,10 @@ Os dois patches dão a mesma ROM; use só um deles.
 
 ## Como aplicar
 
+> **Atenção:** este patch **não funciona na ROM Rev 1 (v1.1)**; com ela, o jogo fica na tela preta.
+> Use a primeira versão, a v1.0, sem "Rev 1" no nome e com CRC32 `006364DB`. Prefira o `.bps`, que
+> confere a ROM antes de aplicar; o `.ips` não confere.
+
 | | |
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA) v1.0, original, sem header, 4 MB |
@@ -136,6 +140,10 @@ boss fight and the **story prologue** from the Game Boy Advance version to the S
 - stereo sound by default.
 
 Stronghold Showdown is now called Kerozene Showdown.
+
+> **Important:** this patch **does not work with the Rev 1 (v1.1) ROM**, which only gives a black
+> screen. Use the first release, v1.0, without "Rev 1" in its name and with CRC32 `006364DB`. The BPS
+> is the safer choice because it checks the ROM before patching; the IPS does not.
 
 Apply the BPS (recommended) or the IPS to an unmodified, headerless Donkey Kong Country 2 (USA) v1.0
 ROM (4 MB, CRC32 `006364DB`). The patched ROM is 6 MB, CRC32 `D89E3895`. Tested on Snes9x, not yet on
