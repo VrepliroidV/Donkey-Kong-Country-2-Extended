@@ -10,7 +10,7 @@ Região do emulador: deixe em automático ou NTSC. O jogo não abre em PAL nem c
 "NTSC (Lie to PAL)", e a ROM original sem patch também não.
 A ROM fica com 6 MB depois do patch.
 Use sempre a ROM original sem modificações, nunca uma que já recebeu um patch.
-CRC32 da ROM depois do patch: F7DE5C3F, nas duas versões.
+CRC32 da ROM depois do patch: 030B3C80, nas duas versões.
 
 Testada no emulador Snes9x. Ainda não foi testada em console real. O emulador ou flashcart precisa
 aceitar ROMs de 6 MB (ExHiROM).
