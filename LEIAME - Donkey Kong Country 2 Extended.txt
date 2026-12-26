@@ -10,7 +10,7 @@ Região do emulador: deixe em automático ou NTSC. O jogo não abre em PAL nem c
 "NTSC (Lie to PAL)", e a ROM original sem patch também não.
 A ROM fica com 6 MB depois do patch.
 Use sempre a ROM original sem modificações, nunca uma que já recebeu um patch.
-CRC32 da ROM depois do patch: E19EDFC4, nas duas versões.
+CRC32 da ROM depois do patch: F7DE5C3F, nas duas versões.
 
 Testada no emulador Snes9x. Ainda não foi testada em console real. O emulador ou flashcart precisa
 aceitar ROMs de 6 MB (ExHiROM).
@@ -56,10 +56,13 @@ O que muda:
   dentro da nave; de volta ao mapa, os Kongs já estão na entrada de The Flying Krock.
 - Música de morte do K. Rool restaurada: ela ficou sem uso na ROM original e volta a tocar quando os
   Kongs morrem em K. Rool Duel e em Krocodile Kore.
+- Museu do Cranky: o pôster do Chief Thunder deu lugar ao Mr. X, personagem que foi cortado do jogo,
+  e o fliperama mostra o Fulgore, do Killer Instinct, na tela.
 
 Créditos:
 - Hack: VrepliroidV (Gabriel Calmon).
 - Donkey Kong Country 2 (SNES e Game Boy Advance), incluindo o Kerozene, o prólogo, os gráficos, as
   músicas e os sons originais: Rare e Nintendo.
+- Killer Instinct e o Fulgore: Rare. Folha de sprites do Fulgore: ant19831983.
 - Donkey Kong e todos os personagens pertencem à Nintendo. Este é um projeto de fã, gratuito e sem
   fins lucrativos, sem ligação com a Nintendo ou com a Rare.

@@ -34,7 +34,7 @@ Use só um deles. Todos dão a mesma ROM no final.
 | | |
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA), v1.0 ou Rev 1, original, sem header, 4 MB |
-| CRC32 depois do patch | `E19EDFC4` nas duas (a ROM fica com 6 MB) |
+| CRC32 depois do patch | `F7DE5C3F` nas duas (a ROM fica com 6 MB) |
 
 1. Baixe o patch da sua ROM, na tabela acima.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -99,6 +99,14 @@ um jogo novo: o B avança o texto e o START pula a história.
 
 ![K. Rool subindo para a nave](images/mapa_nave.png) ![Kongs em The Flying Krock](images/mapa_krock.png)
 
+### Referências no museu do Cranky
+
+- O pôster do Chief Thunder no Cranky's Monkey Museum deu lugar ao **Mr. X**, personagem que foi
+  cortado do Donkey Kong Country 2.
+- O fliperama do museu agora mostra o **Fulgore**, do Killer Instinct, na tela.
+
+![Mr. X e Fulgore no museu do Cranky](images/museu_cranky.png)
+
 ### Música de morte restaurada
 
 A música de morte do K. Rool, que ficou sem uso na ROM original, volta a tocar quando os Kongs
@@ -128,6 +136,7 @@ créditos para quem sugeriu.
 - Hack: VrepliroidV (Gabriel Calmon).
 - Donkey Kong Country 2 (SNES e Game Boy Advance), incluindo o Kerozene, o prólogo, os gráficos, as
   músicas e os sons originais: Rare e Nintendo.
+- Killer Instinct e o Fulgore: Rare. Folha de sprites do Fulgore: ant19831983.
 - Donkey Kong e todos os personagens pertencem à Nintendo. Este é um projeto de fã, gratuito e sem
   fins lucrativos, sem ligação com a Nintendo ou com a Rare.
 
@@ -141,6 +150,8 @@ boss fight and the **story prologue** from the Game Boy Advance version to the S
   language option is on the file select screen);
 - a new cutscene after the boss, with K. Rool's escape and his airship;
 - K. Rool's unused death music, restored in K. Rool Duel and Krocodile Kore;
+- two references in Cranky's Monkey Museum: a poster of Mr. X, a character cut from the game, and
+  Killer Instinct's Fulgore on the arcade screen;
 - stereo sound by default.
 
 Stronghold Showdown is now called Kerozene Showdown.
@@ -158,7 +169,7 @@ Use the patch that matches your ROM (unmodified, headerless, 4 MB):
 > **Emulator region:** keep it on Auto or NTSC. The game does not start in PAL or with the
 > "NTSC (Lie to PAL)" option, and neither does the original unpatched ROM.
 
-Both versions give the same patched ROM: 6 MB, CRC32 `E19EDFC4`. Tested on Snes9x, not yet on real
+Both versions give the same patched ROM: 6 MB, CRC32 `F7DE5C3F`. Tested on Snes9x, not yet on real
 hardware. The ROM is not included.
 
 ## Terms of use (English)
