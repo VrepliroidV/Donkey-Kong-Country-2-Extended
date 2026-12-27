@@ -10,7 +10,7 @@ Região do emulador: deixe em automático ou NTSC. O jogo não abre em PAL nem c
 "NTSC (Lie to PAL)", e a ROM original sem patch também não.
 A ROM fica com 8 MB depois do patch.
 Use sempre a ROM original sem modificações, nunca uma que já recebeu um patch.
-CRC32 da ROM depois do patch: 45E4308C, nas duas versões.
+CRC32 da ROM depois do patch: 2D67C64F, nas duas versões.
 
 Testada no emulador Snes9x. Ainda não foi testada em console real. O emulador ou flashcart precisa
 aceitar ROMs de 8 MB (ExHiROM).
@@ -46,7 +46,8 @@ O que muda:
   World. O mapa geral da ilha continua como no original.
 - Luta contra o Kerozene: o chefe da versão de Game Boy Advance agora é enfrentado no SNES, com
   cores ajustadas para combinar com o castelo e a neblina do mapa no céu. Ele ataca com as Kleevers
-  e com fogo, e dá para subir nos punhos dele.
+  e com fogo, e dá para subir nos punhos dele. Quem entra com um Kong só encontra um barril DK no
+  começo, como nos outros chefes.
 - A fase Stronghold Showdown passa a se chamar Kerozene Showdown ("Duelo com Kerozene" em
   português).
 - Prólogo da história: o prólogo do Game Boy Advance, refeito para o SNES com as cores corrigidas,

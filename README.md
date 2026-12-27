@@ -34,7 +34,7 @@ Use só um deles. Todos dão a mesma ROM no final.
 | | |
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA), v1.0 ou Rev 1, original, sem header, 4 MB |
-| CRC32 depois do patch | `45E4308C` nas duas (a ROM fica com 8 MB) |
+| CRC32 depois do patch | `2D67C64F` nas duas (a ROM fica com 8 MB) |
 
 1. Baixe o patch da sua ROM, na tabela acima.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -82,6 +82,7 @@ A hack foi testada no emulador Snes9x. Ainda não foi testada em console real. C
 - O **Kerozene**, chefe da versão de Game Boy Advance, agora é enfrentado no SNES, com cores
   ajustadas para combinar com o castelo e a neblina do mapa no céu.
 - Ele ataca com as Kleevers e com fogo, e dá para subir nos punhos dele.
+- Quem entra com um Kong só encontra um barril DK no começo, como nos outros chefes.
 - A fase Stronghold Showdown passa a se chamar **Kerozene Showdown** ("Duelo com Kerozene" em
   português).
 
@@ -181,7 +182,7 @@ Use the patch that matches your ROM (unmodified, headerless, 4 MB):
 > **Emulator region:** keep it on Auto or NTSC. The game does not start in PAL or with the
 > "NTSC (Lie to PAL)" option, and neither does the original unpatched ROM.
 
-Both versions give the same patched ROM: 8 MB, CRC32 `45E4308C`. Tested on Snes9x, not yet on real
+Both versions give the same patched ROM: 8 MB, CRC32 `2D67C64F`. Tested on Snes9x, not yet on real
 hardware. The ROM is not included.
 
 ## Terms of use (English)
