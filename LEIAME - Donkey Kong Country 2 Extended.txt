@@ -8,12 +8,12 @@ Use o patch da sua ROM (original, 4 MB, sem header):
 ATENÇÃO: com o patch da outra versão, o jogo fica na tela preta.
 Região do emulador: deixe em automático ou NTSC. O jogo não abre em PAL nem com a opção
 "NTSC (Lie to PAL)", e a ROM original sem patch também não.
-A ROM fica com 6 MB depois do patch.
+A ROM fica com 8 MB depois do patch.
 Use sempre a ROM original sem modificações, nunca uma que já recebeu um patch.
-CRC32 da ROM depois do patch: 030B3C80, nas duas versões.
+CRC32 da ROM depois do patch: 557B0579, nas duas versões.
 
 Testada no emulador Snes9x. Ainda não foi testada em console real. O emulador ou flashcart precisa
-aceitar ROMs de 6 MB (ExHiROM).
+aceitar ROMs de 8 MB (ExHiROM).
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -41,6 +41,9 @@ O que muda:
   canto de baixo, à direita, da tela de seleção de jogo. Alguns textos desenhados nos gráficos
   continuam em inglês, como o Game Over e as placas.
 - O som já começa em estéreo (no original, começa em mono).
+- Mapas dos mundos animados: os mapas de dentro dos mundos, que eram parados no original, agora têm
+  água, lava, nuvens, neblina, fumaça e outros detalhes em movimento, do Gangplank Galleon ao Lost
+  World. O mapa geral da ilha continua como no original.
 - Luta contra o Kerozene: o chefe da versão de Game Boy Advance agora é enfrentado no SNES, com
   cores ajustadas para combinar com o castelo e a neblina do mapa no céu. Ele ataca com as Kleevers
   e com fogo, e dá para subir nos punhos dele.

@@ -3,7 +3,7 @@
 Patch para **Donkey Kong Country 2: Diddy's Kong Quest** (Super Nintendo) que traz para o SNES o
 chefe **Kerozene** e o **prólogo da história**, que só existiam na versão de Game Boy Advance. A
 hack também tem **tradução para português do Brasil**, uma **tela de título nova**, inspirada na
-versão beta do jogo, e uma cutscene nova com a fuga do K. Rool.
+versão beta do jogo, **mapas dos mundos animados** e uma cutscene nova com a fuga do K. Rool.
 
 Hack feita por **VrepliroidV (Gabriel Calmon)**.
 
@@ -34,7 +34,7 @@ Use só um deles. Todos dão a mesma ROM no final.
 | | |
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA), v1.0 ou Rev 1, original, sem header, 4 MB |
-| CRC32 depois do patch | `030B3C80` nas duas (a ROM fica com 6 MB) |
+| CRC32 depois do patch | `557B0579` nas duas (a ROM fica com 8 MB) |
 
 1. Baixe o patch da sua ROM, na tabela acima.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -44,7 +44,7 @@ Use só um deles. Todos dão a mesma ROM no final.
 A ROM não está incluída neste repositório.
 
 A hack foi testada no emulador Snes9x. Ainda não foi testada em console real. Como a ROM fica com
-6 MB (ExHiROM), o emulador ou flashcart precisa aceitar esse formato.
+8 MB (ExHiROM), o emulador ou flashcart precisa aceitar esse formato.
 
 ## O que tem
 
@@ -66,6 +66,16 @@ A hack foi testada no emulador Snes9x. Ainda não foi testada em console real. C
 - O som já começa em **estéreo** (no original, começa em mono).
 
 ![Menu em português](images/menu_portugues.png)
+
+### Mapas dos mundos animados
+
+- Os mapas de dentro dos mundos, que eram parados no original, agora têm **animação**: água, lava,
+  nuvens, neblina, fumaça e outros detalhes do cenário se movem.
+- A animação está em todos eles, do Gangplank Galleon ao Lost World. O mapa geral da ilha continua
+  como no original.
+
+![Gangplank Galleon](images/mapa_galeao.png) ![Crocodile Cauldron](images/mapa_caldeirao.png)
+![Krem Quay](images/mapa_cais.png) ![Lost World](images/mapa_perdido.png)
 
 ### Luta contra o Kerozene
 
@@ -148,6 +158,8 @@ boss fight and the **story prologue** from the Game Boy Advance version to the S
 - a new title screen inspired by the beta version, with a chest that opens, and the full game logo;
 - a **Brazilian Portuguese** translation, which replaces French (the game starts in English; the
   language option is on the file select screen);
+- **animated world maps**: water, lava, clouds, fog, smoke and other details now move in every world,
+  from Gangplank Galleon to the Lost World;
 - a new cutscene after the boss, with K. Rool's escape and his airship;
 - K. Rool's unused death music, restored in K. Rool Duel and Krocodile Kore;
 - two references in Cranky's Monkey Museum: a poster of Mr. X, a character cut from the game, and
@@ -169,7 +181,7 @@ Use the patch that matches your ROM (unmodified, headerless, 4 MB):
 > **Emulator region:** keep it on Auto or NTSC. The game does not start in PAL or with the
 > "NTSC (Lie to PAL)" option, and neither does the original unpatched ROM.
 
-Both versions give the same patched ROM: 6 MB, CRC32 `030B3C80`. Tested on Snes9x, not yet on real
+Both versions give the same patched ROM: 8 MB, CRC32 `557B0579`. Tested on Snes9x, not yet on real
 hardware. The ROM is not included.
 
 ## Terms of use (English)
