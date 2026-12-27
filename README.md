@@ -34,7 +34,7 @@ Use só um deles. Todos dão a mesma ROM no final.
 | | |
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA), v1.0 ou Rev 1, original, sem header, 4 MB |
-| CRC32 depois do patch | `2D67C64F` nas duas (a ROM fica com 8 MB) |
+| CRC32 depois do patch | `2CCD26FE` nas duas (a ROM fica com 8 MB) |
 
 1. Baixe o patch da sua ROM, na tabela acima.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -107,6 +107,8 @@ um jogo novo: o B avança o texto e o START pula a história.
 - No mapa, a nave chega e o K. Rool sobe pela escada.
 - Na muralha, os Kongs encontram o Donkey Kong amarrado, e ele é puxado para dentro da nave.
 - De volta ao mapa, os Kongs já estão na entrada de The Flying Krock.
+- A cutscene só acontece na primeira vitória. Nas seguintes, os Kongs saem pela direita e o jogo volta
+  direto ao mapa.
 
 ![K. Rool subindo para a nave](images/mapa_nave.png) ![Kongs em The Flying Krock](images/mapa_krock.png)
 
@@ -182,7 +184,7 @@ Use the patch that matches your ROM (unmodified, headerless, 4 MB):
 > **Emulator region:** keep it on Auto or NTSC. The game does not start in PAL or with the
 > "NTSC (Lie to PAL)" option, and neither does the original unpatched ROM.
 
-Both versions give the same patched ROM: 8 MB, CRC32 `2D67C64F`. Tested on Snes9x, not yet on real
+Both versions give the same patched ROM: 8 MB, CRC32 `2CCD26FE`. Tested on Snes9x, not yet on real
 hardware. The ROM is not included.
 
 ## Terms of use (English)

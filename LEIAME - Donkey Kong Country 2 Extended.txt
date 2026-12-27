@@ -10,7 +10,7 @@ Região do emulador: deixe em automático ou NTSC. O jogo não abre em PAL nem c
 "NTSC (Lie to PAL)", e a ROM original sem patch também não.
 A ROM fica com 8 MB depois do patch.
 Use sempre a ROM original sem modificações, nunca uma que já recebeu um patch.
-CRC32 da ROM depois do patch: 2D67C64F, nas duas versões.
+CRC32 da ROM depois do patch: 2CCD26FE, nas duas versões.
 
 Testada no emulador Snes9x. Ainda não foi testada em console real. O emulador ou flashcart precisa
 aceitar ROMs de 8 MB (ExHiROM).
@@ -57,7 +57,8 @@ O que muda:
   ou em português, conforme o idioma escolhido.
 - Cutscene nova depois do Kerozene: o K. Rool foge usando o jato do bacamarte; no mapa, a nave chega
   e ele sobe pela escada; na muralha, os Kongs encontram o Donkey Kong amarrado, e ele é puxado para
-  dentro da nave; de volta ao mapa, os Kongs já estão na entrada de The Flying Krock.
+  dentro da nave; de volta ao mapa, os Kongs já estão na entrada de The Flying Krock. Ela só acontece
+  na primeira vitória; nas seguintes, o jogo volta direto ao mapa.
 - Música de morte do K. Rool restaurada: ela ficou sem uso na ROM original e volta a tocar quando os
   Kongs morrem em K. Rool Duel e em Krocodile Kore.
 - Museu do Cranky: o pôster do Chief Thunder deu lugar ao Mr. X, personagem que foi cortado do jogo,
