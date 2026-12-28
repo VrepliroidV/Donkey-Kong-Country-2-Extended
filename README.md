@@ -34,7 +34,7 @@ Use só um deles. Todos dão a mesma ROM no final.
 | | |
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA), v1.0 ou Rev 1, original, sem header, 4 MB |
-| CRC32 depois do patch | `57F679C2` nas duas (a ROM fica com 8 MB) |
+| CRC32 depois do patch | `5A232E56` nas duas (a ROM fica com 8 MB) |
 
 1. Baixe o patch da sua ROM, na tabela acima.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -73,8 +73,10 @@ A hack foi testada no emulador Snes9x. Ainda não foi testada em console real. C
   nuvens, neblina, fumaça e outros detalhes do cenário se movem.
 - A animação está em todos eles, do Gangplank Galleon ao Lost World. O mapa geral da ilha continua
   como no original.
-- No mapa de The Flying Krock, a nave do K. Rool foi redesenhada, com hélices girando e fumaça saindo
-  dos canos.
+- No mapa de The Flying Krock, a nave do K. Rool foi redesenhada, com hélices girando, luzes
+  vermelhas piscando e fumaça saindo dos canos.
+- No mapa de Krazy Kremland, os carrinhos de caveira percorrem a montanha-russa inteira, do trilho de
+  cima até o de baixo.
 
 ![Gangplank Galleon](images/mapa_galeao.png) ![Crocodile Cauldron](images/mapa_caldeirao.png)
 ![Krem Quay](images/mapa_cais.png) ![Lost World](images/mapa_perdido.png)
@@ -186,7 +188,7 @@ Use the patch that matches your ROM (unmodified, headerless, 4 MB):
 > **Emulator region:** keep it on Auto or NTSC. The game does not start in PAL or with the
 > "NTSC (Lie to PAL)" option, and neither does the original unpatched ROM.
 
-Both versions give the same patched ROM: 8 MB, CRC32 `57F679C2`. Tested on Snes9x, not yet on real
+Both versions give the same patched ROM: 8 MB, CRC32 `5A232E56`. Tested on Snes9x, not yet on real
 hardware. The ROM is not included.
 
 ## Terms of use (English)
