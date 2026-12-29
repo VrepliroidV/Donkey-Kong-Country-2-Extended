@@ -34,7 +34,7 @@ Use só um deles. Todos dão a mesma ROM no final.
 | | |
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA), v1.0 ou Rev 1, original, sem header, 4 MB |
-| CRC32 depois do patch | `6254004E` nas duas (a ROM fica com 8 MB) |
+| CRC32 depois do patch | `78175636` nas duas (a ROM fica com 8 MB) |
 
 1. Baixe o patch da sua ROM, na tabela acima.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -80,6 +80,7 @@ A hack foi testada no emulador Snes9x. Ainda não foi testada em console real. C
 
 ![Gangplank Galleon](images/mapa_galeao.png) ![Crocodile Cauldron](images/mapa_caldeirao.png)
 ![Krem Quay](images/mapa_cais.png) ![Lost World](images/mapa_perdido.png)
+![The Flying Krock](images/mapa_nave_krock.png)
 
 ### Luta contra o Kerozene
 
@@ -203,7 +204,7 @@ Use the patch that matches your ROM (unmodified, headerless, 4 MB):
 > **Emulator region:** keep it on Auto or NTSC. The game does not start in PAL or with the
 > "NTSC (Lie to PAL)" option, and neither does the original unpatched ROM.
 
-Both versions give the same patched ROM: 8 MB, CRC32 `6254004E`. Tested on Snes9x, not yet on real
+Both versions give the same patched ROM: 8 MB, CRC32 `78175636`. Tested on Snes9x, not yet on real
 hardware. The ROM is not included.
 
 ## Terms of use (English)
