@@ -34,7 +34,7 @@ Use só um deles. Todos dão a mesma ROM no final.
 | | |
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA), v1.0 ou Rev 1, original, sem header, 4 MB |
-| CRC32 depois do patch | `0472D5DB` nas duas (a ROM fica com 8 MB) |
+| CRC32 depois do patch | `DF88C759` nas duas (a ROM fica com 8 MB) |
 
 1. Baixe o patch da sua ROM, na tabela acima.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -206,7 +206,7 @@ Use the patch that matches your ROM (unmodified, headerless, 4 MB):
 > **Emulator region:** keep it on Auto or NTSC. The game does not start in PAL or with the
 > "NTSC (Lie to PAL)" option, and neither does the original unpatched ROM.
 
-Both versions give the same patched ROM: 8 MB, CRC32 `0472D5DB`. Tested on Snes9x, not yet on real
+Both versions give the same patched ROM: 8 MB, CRC32 `DF88C759`. Tested on Snes9x, not yet on real
 hardware. The ROM is not included.
 
 ## Terms of use (English)
