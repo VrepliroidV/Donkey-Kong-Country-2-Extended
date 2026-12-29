@@ -10,7 +10,7 @@ Região do emulador: deixe em automático ou NTSC. O jogo não abre em PAL nem c
 "NTSC (Lie to PAL)", e a ROM original sem patch também não.
 A ROM fica com 8 MB depois do patch.
 Use sempre a ROM original sem modificações, nunca uma que já recebeu um patch.
-CRC32 da ROM depois do patch: 48CAC1BF, nas duas versões.
+CRC32 da ROM depois do patch: 2CBB8180, nas duas versões.
 
 Testada no emulador Snes9x. Ainda não foi testada em console real. O emulador ou flashcart precisa
 aceitar ROMs de 8 MB (ExHiROM).
@@ -53,7 +53,9 @@ O que muda:
 - A fase Stronghold Showdown passa a se chamar Kerozene Showdown ("Duelo com Kerozene" em
   português).
 - Prólogo da história: o prólogo do Game Boy Advance, refeito para o SNES com as cores corrigidas,
-  aparece ao começar um jogo novo. O B avança o texto e o START pula a história. A cabine da nave
+  aparece ao começar um jogo novo. O B avança o texto e o START pula a história. A nave do
+  K. Rool foi redesenhada de lado, para ficar parecida com a do mapa de The Flying Krock, com
+  hélices girando e luzes piscando (é a mesma da cutscene depois do Kerozene). A cabine da nave
   usa o cenário e os personagens do próprio jogo de SNES. As músicas também são as do SNES: a do
   Funky's Flights na praia e a da nave do K. Rool da cabine até o fim. Os textos aparecem em inglês
   ou em português, conforme o idioma escolhido.

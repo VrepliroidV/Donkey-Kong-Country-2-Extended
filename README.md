@@ -34,7 +34,7 @@ Use só um deles. Todos dão a mesma ROM no final.
 | | |
 |---|---|
 | ROM necessária | Donkey Kong Country 2 (USA), v1.0 ou Rev 1, original, sem header, 4 MB |
-| CRC32 depois do patch | `48CAC1BF` nas duas (a ROM fica com 8 MB) |
+| CRC32 depois do patch | `2CBB8180` nas duas (a ROM fica com 8 MB) |
 
 1. Baixe o patch da sua ROM, na tabela acima.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -100,6 +100,8 @@ um jogo novo: o B avança o texto e o START pula a história.
 ![Cranky e Donkey Kong na praia](images/prologo_praia.png) ![A nave chega à ilha](images/prologo_nave.png)
 ![Donkey Kong capturado](images/prologo_cabine.png)
 
+- A nave do K. Rool foi redesenhada de lado, para ficar parecida com a do mapa de The Flying Krock, com
+  hélices girando e luzes vermelhas piscando. É a mesma da cutscene depois do Kerozene.
 - A cabine da nave usa o cenário e os personagens do próprio Donkey Kong Country 2 de SNES.
 - As músicas também são as do SNES: a do Funky's Flights na praia e a da nave do K. Rool da cabine
   até o fim.
@@ -176,6 +178,8 @@ boss fight and the **story prologue** from the Game Boy Advance version to the S
 - **animated world maps**: water, lava, clouds, fog, smoke and other details now move in every world,
   from Gangplank Galleon to the Lost World;
 - a new cutscene after the boss, with K. Rool's escape and his airship;
+- a redrawn airship in the prologue and in that cutscene, matching the one on the SNES map, with
+  spinning propellers and blinking lights;
 - K. Rool's unused death music, restored in K. Rool Duel and Krocodile Kore;
 - two references in Cranky's Monkey Museum: a poster of Mr. X, a character cut from the game, and
   Killer Instinct's Fulgore on the arcade screen;
@@ -199,7 +203,7 @@ Use the patch that matches your ROM (unmodified, headerless, 4 MB):
 > **Emulator region:** keep it on Auto or NTSC. The game does not start in PAL or with the
 > "NTSC (Lie to PAL)" option, and neither does the original unpatched ROM.
 
-Both versions give the same patched ROM: 8 MB, CRC32 `48CAC1BF`. Tested on Snes9x, not yet on real
+Both versions give the same patched ROM: 8 MB, CRC32 `2CBB8180`. Tested on Snes9x, not yet on real
 hardware. The ROM is not included.
 
 ## Terms of use (English)
