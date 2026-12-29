@@ -10,7 +10,7 @@ Região do emulador: deixe em automático ou NTSC. O jogo não abre em PAL nem c
 "NTSC (Lie to PAL)", e a ROM original sem patch também não.
 A ROM fica com 8 MB depois do patch.
 Use sempre a ROM original sem modificações, nunca uma que já recebeu um patch.
-CRC32 da ROM depois do patch: 78175636, nas duas versões.
+CRC32 da ROM depois do patch: 0472D5DB, nas duas versões.
 
 Testada no emulador Snes9x. Ainda não foi testada em console real. O emulador ou flashcart precisa
 aceitar ROMs de 8 MB (ExHiROM).
@@ -68,8 +68,9 @@ O que muda:
 - Museu do Cranky: o pôster do Chief Thunder deu lugar ao Mr. X, personagem que foi cortado do jogo,
   e o fliperama mostra o Fulgore, do Killer Instinct, na tela.
 - Easter egg em Castle Crush: o famoso glitch do barril, que podia travar o jogo e estragar o save,
-  agora transforma o jogador em um chefe sorteado (Krow, Kleever, Kudgel, King Zing ou K. Rool), que
-  é derrotado na mesma hora. O truque custa uma vida.
+  agora funciona sem travar perto do barril do Rambi. O Kong carrega um barril invisível e, ao lançar,
+  o barril do Rambi é puxado até ele, estoura e sai um chefe sorteado (Krow, Kleever, Kudgel, King Zing
+  ou K. Rool), que é derrotado na mesma hora. O truque custa uma vida.
 - Levar dano dentro de um barril de animal com um Kong só não deixa mais a partida presa: o barril
   quebra e o Kong perde a vida normalmente.
 
